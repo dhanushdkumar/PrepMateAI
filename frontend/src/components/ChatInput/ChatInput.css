@@ -1,0 +1,62 @@
+.chat-input-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.chat-input-error {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--danger-text);
+  padding-left: 0.25rem;
+}
+
+.chat-input-box {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.5rem 0.55rem 0.5rem 1rem;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.chat-input-box:focus-within {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px var(--primary-tint);
+}
+
+.chat-text-input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  background: transparent;
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  padding: 0.45rem 0;
+}
+
+.chat-text-input:focus-visible {
+  outline: none;
+}
+
+.chat-text-input::placeholder {
+  color: var(--text-muted);
+}
+
+.chat-send-btn {
+  padding: 0.6rem 1.05rem;
+  border-radius: var(--radius-md);
+}
+
+@media (max-width: 640px) {
+  .chat-send-label {
+    display: none;
+  }
+
+  .chat-send-btn {
+    padding: 0.6rem 0.8rem;
+  }
+}

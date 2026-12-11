@@ -1,0 +1,172 @@
+.chart-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.chart-svg {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.chart-grid-line {
+  stroke: var(--border-color);
+  stroke-width: 1;
+  stroke-dasharray: 4 4;
+}
+
+.chart-bar-group {
+  cursor: pointer;
+}
+
+.chart-bar {
+  fill: var(--primary-lighter);
+  transition: fill var(--transition-fast), opacity var(--transition-fast);
+}
+
+.chart-bar.active,
+.chart-bar-group:hover .chart-bar {
+  fill: var(--primary-color);
+}
+
+.chart-axis-label {
+  font-size: 11px;
+  font-weight: 500;
+  fill: var(--text-muted);
+}
+
+.chart-value-label {
+  font-size: 11px;
+  font-weight: 700;
+  fill: var(--primary-color);
+}
+
+.chart-area-fill {
+  fill: var(--primary-tint);
+  opacity: 0.75;
+}
+
+.chart-line-stroke {
+  fill: none;
+  stroke: var(--primary-color);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.chart-point-group {
+  cursor: pointer;
+}
+
+.chart-dot {
+  fill: var(--bg-surface);
+  stroke: var(--primary-color);
+  stroke-width: 2.5;
+  transition: r var(--transition-fast), fill var(--transition-fast);
+}
+
+.chart-dot.active {
+  fill: var(--primary-color);
+}
+
+.chart-caption-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.6rem 0.85rem;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-muted);
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+}
+
+.donut-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.donut-svg {
+  width: 156px;
+  height: 156px;
+  flex-shrink: 0;
+}
+
+.donut-track {
+  fill: none;
+  stroke: var(--bg-muted);
+  stroke-width: 16;
+}
+
+.donut-segment {
+  fill: none;
+  stroke-width: 16;
+  transform: rotate(-90deg);
+  transform-origin: 75px 75px;
+  transition: stroke-dasharray 350ms ease;
+}
+
+.donut-completed {
+  stroke: var(--success-color);
+}
+
+.donut-progress {
+  stroke: var(--primary-color);
+}
+
+.donut-pending {
+  stroke: var(--secondary-light);
+}
+
+.donut-center-value {
+  font-size: 1.5rem;
+  font-weight: 800;
+  fill: var(--text-primary);
+}
+
+.donut-center-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  fill: var(--text-muted);
+}
+
+.donut-legend {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  min-width: 150px;
+}
+
+.donut-legend-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: var(--radius-full);
+  flex-shrink: 0;
+}
+
+.dot-completed {
+  background-color: var(--success-color);
+}
+
+.dot-progress {
+  background-color: var(--primary-color);
+}
+
+.dot-pending {
+  background-color: var(--secondary-light);
+}

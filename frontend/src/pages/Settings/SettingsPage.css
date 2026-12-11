@@ -1,0 +1,194 @@
+.settings-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+}
+
+.settings-card {
+  padding: 1.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.settings-card-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.settings-card-heading > svg {
+  font-size: 1.4rem;
+  color: var(--primary-color);
+  margin-top: 0.15rem;
+  flex-shrink: 0;
+}
+
+.theme-options-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.theme-option-card {
+  padding: 1.1rem;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--border-color);
+  background-color: var(--bg-app);
+  text-align: left;
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  transition: border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.theme-option-card:hover {
+  border-color: var(--primary-light);
+}
+
+.theme-option-card.active {
+  border-color: var(--primary-color);
+  background-color: var(--primary-tint);
+}
+
+.theme-option-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-surface);
+  color: var(--primary-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+  flex-shrink: 0;
+}
+
+.theme-option-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.theme-option-copy strong {
+  font-size: 0.98rem;
+  color: var(--text-primary);
+}
+
+.theme-option-copy span {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+
+.settings-two-col {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.settings-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+}
+
+.setting-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 0.95rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.setting-row:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.setting-row-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.setting-row-label {
+  font-size: 0.935rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  cursor: pointer;
+}
+
+.setting-row-desc {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+/* Custom Accessible Toggle Switch */
+.pm-switch {
+  appearance: none;
+  position: relative;
+  width: 46px;
+  height: 26px;
+  border-radius: var(--radius-full);
+  background-color: var(--border-strong);
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: background-color var(--transition-fast);
+}
+
+.pm-switch::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 20px;
+  height: 20px;
+  border-radius: var(--radius-full);
+  background-color: var(--white);
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-fast);
+}
+
+.pm-switch:checked {
+  background-color: var(--primary-color);
+}
+
+.pm-switch:checked::after {
+  transform: translateX(20px);
+}
+
+.account-actions-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.account-status-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.45rem;
+  max-width: 580px;
+}
+
+.account-status-text {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.account-buttons {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+@media (max-width: 900px) {
+  .theme-options-grid,
+  .settings-two-col {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,58 @@
+.stat-card {
+  padding: 1.25rem 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.stat-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.stat-card-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.stat-card-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  flex-shrink: 0;
+}
+
+.stat-tone-primary {
+  background-color: var(--primary-tint);
+  color: var(--primary-color);
+}
+
+.stat-tone-success {
+  background-color: var(--success-bg);
+  color: var(--success-text);
+}
+
+.stat-tone-warning {
+  background-color: var(--warning-bg);
+  color: var(--warning-text);
+}
+
+.stat-card-value {
+  font-size: 1.85rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  line-height: 1.15;
+}
+
+.stat-card-trend {
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+}
